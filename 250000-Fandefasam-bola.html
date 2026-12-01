@@ -1372,11 +1372,11 @@ const REPLIES = [
   }
  
   function seedInitialComments(){
-    const seed = [
-      ["Chidinma Okafor", pick(TOP_COMMENTS), [["Emeka Obi", pick(REPLIES)]]],
-      ["Ibrahim Musa", pick(TOP_COMMENTS), []],
-      ["Ngozi Eze", pick(TOP_COMMENTS), [["Aisha Bello", pick(REPLIES)], ["Segun Ogunleye", pick(REPLIES)]]],
-    ];
+const seed = [
+  ["Fara Rasoanaivo", pick(TOP_COMMENTS), [["Andry Randrianarisoa", pick(REPLIES)]]],
+  ["Hery Rakotomalala", pick(TOP_COMMENTS), []],
+  ["Hanitra Razafindrazaka", pick(TOP_COMMENTS), [["Miora Rakotondrasoa", pick(REPLIES)], ["Tojo Andriamihaja", pick(REPLIES)]]],
+];
     seed.slice().reverse().forEach(([name, text, replies])=>{
       const id = appendTopLevel(name, text, maybeCommentImagePath());
       const entry = commentStore.find(c=>c.id===id);
